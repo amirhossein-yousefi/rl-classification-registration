@@ -1,0 +1,10 @@
+# rlp-RL-A2-2026-11-06: amendment A-2 (pre-result): VM setup removes any installed optional package that the pinned libraries reject, records the removal, and runs a LoRA-attach smoke before the driver starts. Host tools only; the code manifest stays at version 2. Filed 2026-11-07
+# code manifest version 2: dc624b379e01d6cbd05277561dbb3e48f364a4574e8e0778c322eaea1f4344b9
+1739b11b7328adfd0be4ad95aa179f8f97fd8c308a1783dc869379e735d9a7ec  rlp_wave/RLP_REGISTERED.json
+55517ac07c0fbed05eb5302b622e42aae6b866a77c2bca0657b50647871fb28b  rlp_wave/build_logs/SUITE_GREEN.json
+aa633bd4ce6279758ca41d67c5f6615f609b467620c59e4754704434b99b949c  rlp_wave/bundles/rlp_bundle_cmv2-dc624b379e01.tar.gz
+a472ca6c179aef0ad150696267775a30066b9b579b2c5d8c3d828dfc07fa0237  rlp_wave/ledger/archive/RL-A1_2026-11-05/SUITE_GREEN.json
+ce2c74f482839c5cd3ed84987e1a9df05000a08fd019aca84e76317e5de5d1b4  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-06b.md
+5a2b547166f3aa08323d2bf42fefe55a50609aa24e7718d4b12b0981f35cd1af  rlp_wave/build_logs/A2_BUILD_MAIN.json
+29f8f4e16d22e5a995c846ceae37d783553d43dba514c26631aec75723367dfd  rlp_wave/tools/vm/setup_env.py.tmpl
+b22603374e9b4aaf90cf1b4ae159e36f27cc15dce3d18cf3f09626a35fbdaf9d  rlp_wave/tests/d/test_a2_env.py
