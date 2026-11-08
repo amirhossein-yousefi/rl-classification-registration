@@ -1,0 +1,27 @@
+# rlp-RL-A3-2026-11-07: amendment A-3 (pre-result): the training lock becomes the pre-resolved fallback (torch 2.11.0) after a Colab image torch change; VM setup removes image packages built for another torch and runs a GPU smoke; the host keeps a record of every setup failure; bring-up failures are counted per queue lineage; filed host tools may be superseded only by declared archive copies. Code manifest unchanged (version 2). Filed 2026-11-08
+# code manifest version 2: dc624b379e01d6cbd05277561dbb3e48f364a4574e8e0778c322eaea1f4344b9
+36619097506ee830d294c8441c6f4cff3f007750b280f885e4dd07766315ae55  rlp_wave/RLP_REGISTERED.json
+907b4ae3d95f8a758123573e6173bca0d2fdcb7155d645a5ee60d42a47adef72  rlp_wave/build_logs/SUITE_GREEN.json
+aa633bd4ce6279758ca41d67c5f6615f609b467620c59e4754704434b99b949c  rlp_wave/bundles/rlp_bundle_cmv2-dc624b379e01.tar.gz
+1739b11b7328adfd0be4ad95aa179f8f97fd8c308a1783dc869379e735d9a7ec  rlp_wave/ledger/archive/RL-A1_2026-11-05/RLP_REGISTERED.json
+5de06b56c1d273952bc10f40c90bd9c7a9aaeadf9f63c07abdd0cb9d136e04d2  rlp_wave/ledger/archive/RL-A1_2026-11-05/rlp_wave/tools/rlp_watch.py
+524fa472880317f677b79491a73ba6fd9051b330fd275fc54503bfebd335c51f  rlp_wave/ledger/archive/RL-A1_2026-11-05/rlp_wave/tools/prefile_check.py
+b825a3fce7418a29231d5e811fecc236910c57e2ab7a19e3da2aabfe3b1117cd  rlp_wave/ledger/archive/RL-A1_2026-11-05/rlp_wave/tools/make_registration.py
+1739b11b7328adfd0be4ad95aa179f8f97fd8c308a1783dc869379e735d9a7ec  rlp_wave/ledger/archive/RL-A2_2026-11-06/RLP_REGISTERED.json
+55517ac07c0fbed05eb5302b622e42aae6b866a77c2bca0657b50647871fb28b  rlp_wave/ledger/archive/RL-A2_2026-11-06/SUITE_GREEN.json
+29f8f4e16d22e5a995c846ceae37d783553d43dba514c26631aec75723367dfd  rlp_wave/ledger/archive/RL-A2_2026-11-06/rlp_wave/tools/vm/setup_env.py.tmpl
+9e9db78b473b71a201f4362c21e8df6520a114a2e39ef3177022d98c8aca5f9c  rlp_wave/ledger/archive/SUPERSEDES_RL-A3_2026-11-07.txt
+4d1847f5e6bac401de96e8ba7ed915ac96e9058c3d3580c2c1598aa594cbd2b2  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-07.md
+c7cd0538d11d5c8aa5a68b2e568cabf997f08a898d13e685d4b7abf30eb4d1d8  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-08.md
+d3bdd91cc0e3238334ab56a88fa684e78d7d2216267c95e0ab91c8f6f7d23ba1  rlp_wave/build_logs/A3_BUILD_MAIN.json
+fdcff50028e71cb33360abfdc42f9ca3c8880e3f5ab19612e87b0cb77430a8be  rlp_wave/build_logs/A3_AUDIT_FILING.json
+99b15a225d36d8d895cd065fb12ced104cfb87e1adcd0f4de1e8af91a8cb95e0  rlp_wave/tools/vm/setup_env.py.tmpl
+a5ac6c8fb5f7562bb551d185fc9b5d561603f90ab62fa1ead56567a6fd607ebf  rlp_wave/tools/vm/canary.py.tmpl
+4fd9b5d0ff8876886b77e5e5e7f54c6ca295bc426c7603326e46af2776e9f452  rlp_wave/tools/rlp_mkexec.py
+598cf9c5ca46178051b209a48b7340f83dc7a8bda2e47e925467708a6e25757d  rlp_wave/tools/rlp_watch.py
+6f9f2611ecc6b8bfed8db2c8cb29b8131b667e964739875abd5f415e2b785212  rlp_wave/tools/prefile_check.py
+bba81efe599e8510070ae1601269ae5f80161e5d314a265ea726e298bb5a9915  rlp_wave/tools/make_registration.py
+9c37813aee0ffb0fb9fc0705475f24458af04596575d5de005ca52a84d7475b3  rlp_wave/tests/d/test_a3_setup.py
+21b50957b9b30d5befeb626ae5c1257cf8469bb637ee3ba637aa339752d8afe7  rlp_wave/tests/d/test_a3_watch.py
+96ec3ed34a67114f6494141efbc4c57399657ffd175ac6c01dfde73c37b1cecf  rlp_wave/tests/d/test_a3_prefile.py
+32541cddcf39adb200e73d4e1da343c7cf7b23e433939a1d87ab2b81bc8d60f0  rlp_wave/tests/d/test_a3_registration.py
