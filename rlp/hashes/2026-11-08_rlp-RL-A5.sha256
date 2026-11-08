@@ -1,0 +1,16 @@
+# rlp-RL-A5-2026-11-08: amendment A-5 (pre-result; host tools only): the T0 report keeps tool reports without a model out of its per-model table, and a session whose VM released itself is forgotten through a sanctioned path. Code manifest unchanged (version 3). Filed 2026-11-08
+# code manifest version 3: 7182a29fc0362e791002fc12a6d6ebe59a3d11f97a3eb26b9e1471508e5b1b97
+5584eac73a425cb90d4c399032d148d4079501796e2dd8718a17abd6f482ab10  rlp_wave/build_logs/SUITE_GREEN.json
+07706b667eea95b63c713b92112e0a9b0bf9755fd34b53f0bee4f6a402159b71  rlp_wave/ledger/archive/RL-A1_2026-11-05/rlp_wave/tools/rlp_t0_report.py
+c06421893af829a7d8c1c8ec30bfc7df2f7d4539802bf8e24a303eda5847b4ff  rlp_wave/ledger/archive/RL-A4_2026-11-08/rlp_wave/tools/rlp_watch.py
+5c58fcbed91fcd70b981c5da172254987016267a06273beaf244d1e4b37efcd1  rlp_wave/ledger/archive/RL-A4_2026-11-08/SUITE_GREEN.json
+f1bc8a4a4d919e7913bc75fc69edb1041db95714fea8c1a9aad6ef4e439ffb6a  rlp_wave/ledger/archive/RL-A4_2026-11-08/rlp_wave/tests/d/test_a4_watch.py
+f73cc1a263ab127f93217692094b410388d00c974073cd93802dc1556d891459  rlp_wave/ledger/archive/SUPERSEDES_RL-A5_2026-11-08.txt
+31282e04c1c10c9f05a73ab6fd4dc0d1df186661aa5f79717a7b4879c182b895  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-08c.md
+3fb6655538ce0814a18a654f510dd41b98bbb263c0e29c51a519880a229b72b8  rlp_wave/build_logs/A5_BUILD_MAIN.json
+481e53e23d61e15be85937795aebc93b516470b0f9b314f2b90221eb004a990c  rlp_wave/tools/rlp_t0_report.py
+a01c5f937c74f446750d01988eb2add1dd2dbbbe6721d7124aa1562b7d8769b8  rlp_wave/tools/rlp_watch.py
+4d89d9dff4106d1001768fae782dcc95cb50b8a1e6c64de78001b582a41d242a  rlp_wave/tools/rlp_refresh_proxy_token.py
+9ca80ca6ada9a67d9301353b98ffaffefbb49e69abcaf10a0d5e1b6b1f9ac17a  rlp_wave/tools/rlp_colab.sh
+8d5522cb4fcd4ab87a5ca0731a5991c2e76fb8e0401dffba45e75060d70d31d2  rlp_wave/tests/d/test_a4_watch.py
+8daba79a52229c73ee98a317665ba30b39163d5b8de15cd4e4dc5b10b3c4f065  rlp_wave/tests/d/test_a5_tools.py
