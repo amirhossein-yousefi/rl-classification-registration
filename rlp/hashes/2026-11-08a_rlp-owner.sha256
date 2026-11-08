@@ -1,0 +1,4 @@
+# rlp-owner-2026-11-08a: hash commitments of the owner's decisions of 2026-11-08 (the main session's recommendations accepted; a multiple-choice corpus, OpenBookQA, at the corpus tier; this repository rebuilt without the FreeTSA tokens) and the rebuild record
+a01afd9266bf9483473d27ca07ce14baaf45a63b3541fc38af85eef08783adcc  rlp_wave/ledger/OWNER_ENTRY_2026-11-08a_verbatim.md
+9e323cf3a858a2f33e85fd59b9e59b3dd1c3fd2b5eb101e322f55c4ca6bda10f  rlp_wave/ledger/REGISTRATION_REPO_REBUILD_2026-11-08.md
+fbe3d827e9512df4554b67877742e18c5ae72eef43b983811c911f510d9c6b0e  rlp_wave/build_logs/registration_repo_rebuild_2026-11-08.py
