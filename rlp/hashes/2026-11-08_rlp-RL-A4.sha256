@@ -1,0 +1,17 @@
+# rlp-RL-A4-2026-11-08: amendment A-4 (pre-result): two code defects found in T0 are fixed (a regex target set counted as one pattern; the decision model's trunk ids passed with their batch dimension), and the host ends a VM that released itself. Code manifest version 3. Filed 2026-11-08
+# code manifest version 3: 7182a29fc0362e791002fc12a6d6ebe59a3d11f97a3eb26b9e1471508e5b1b97
+3d3a4897a669bd50a9fe4aee5b555d1580ac29f9b6866b5e0e20be532ba0ab97  rlp_wave/RLP_REGISTERED.json
+5c58fcbed91fcd70b981c5da172254987016267a06273beaf244d1e4b37efcd1  rlp_wave/build_logs/SUITE_GREEN.json
+f240997657d47fa595560d47f98bb29bc2edb777d16b5c98472dff99fd18c470  rlp_wave/bundles/rlp_bundle_cmv3-7182a29fc036.tar.gz
+36619097506ee830d294c8441c6f4cff3f007750b280f885e4dd07766315ae55  rlp_wave/ledger/archive/RL-A3_2026-11-07/RLP_REGISTERED.json
+907b4ae3d95f8a758123573e6173bca0d2fdcb7155d645a5ee60d42a47adef72  rlp_wave/ledger/archive/RL-A3_2026-11-07/SUITE_GREEN.json
+32541cddcf39adb200e73d4e1da343c7cf7b23e433939a1d87ab2b81bc8d60f0  rlp_wave/ledger/archive/RL-A3_2026-11-07/rlp_wave/tests/d/test_a3_registration.py
+598cf9c5ca46178051b209a48b7340f83dc7a8bda2e47e925467708a6e25757d  rlp_wave/ledger/archive/RL-A3_2026-11-07/rlp_wave/tools/rlp_watch.py
+f683905656dab4064acad531e801f53057c507f3613c13725fa954316f163e20  rlp_wave/ledger/archive/SUPERSEDES_RL-A4_2026-11-08.txt
+9a98b55ef5db1d74d0becb4c8de4fd27b53fd051d2ff6d00094840acac133f59  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-08b.md
+40a028436f52e0f700e7b680de87c984546b2a6f0730da748d8200535136db1d  rlp_wave/build_logs/A4_BUILD_MAIN.json
+c06421893af829a7d8c1c8ec30bfc7df2f7d4539802bf8e24a303eda5847b4ff  rlp_wave/tools/rlp_watch.py
+1d7205c13faa74008e14144abe17a6b5b2163ee66ebe24819acc83f8e4dc7b4d  rlp_wave/tests/d/test_a3_registration.py
+f1bc8a4a4d919e7913bc75fc69edb1041db95714fea8c1a9aad6ef4e439ffb6a  rlp_wave/tests/d/test_a4_watch.py
+e7e7d930a081dbfeba527f82fe7cce367e63827ce3d10f85b8a522bef3f8351a  rlp_wave/tests/ce/test_a4_fixes.py
+90ecd3f220b68596f879767bda2a6408a975f2cfc3e12c7ad37c60f1af330908  rlp_wave/tests/ce/mock_d1/modeling_d1.py
