@@ -1,0 +1,28 @@
+# rlp-RL-A7-2026-11-15: amendment A-7 (pre-result): July's target-preserving document fit for the July-recipe SFT arms at July's 1024 (DR-M16 restored); max length 4096 for every other SFT stage and the preference arms (RL-0 I-6.13 amended; KTO's KL sequences guarded); P1's code path re-recorded before P1's first job (A6-R14 (a) amended; make_registration --p1-path-pre-result); the T2-04 screen's 3 run configurations (CM6, unfiled, folded in); code manifest version 6; registration record v8. Filed 2026-11-15
+# code manifest version 6: b70d16cad7b2a1c881daadd09015a8f59ba40bc5111db48e58a8f37f2eb1c88b
+bf6e3ade828a422bc596d8e4fc48380e5cae32ba39347d76740be8b1c52276e0  rlp_wave/RLP_REGISTERED.json
+1daa2622c58d441e227e6059baf8b15ee9e508c9aaa80c1a216e21f9ee325ad4  rlp_wave/build_logs/SUITE_GREEN.json
+6ede56d973d9f40f6df94db784ff7b9883090a03627c44fdea377e0badc714b2  rlp_wave/bundles/rlp_bundle_cmv6-b70d16cad7b2.tar.gz
+25773f30e7bf5204aa623f3b1bffdbda27c0ff4c41f062dc38597ccbec702224  rlp_wave/build_logs/P1_CODE_PATH_v6.json
+24eaaa42b7ee8c5a6f224a77913ea21167da2b3346f892d1362db44919c2cbea  rlp_wave/ledger/archive/CM5_2026-11-14/RLP_REGISTERED.json
+90583a7077cb9d32b231f45e2bd1c737143128fe8af88153631f87b0c14b0301  rlp_wave/ledger/archive/CM5_2026-11-14/SUITE_GREEN.json
+00c181bd79ba9b540d5d73434362fd3ff5b12ce8d6b98bbeec584d7c109d11ad  rlp_wave/ledger/archive/RL-A6_2026-11-09/rlp_wave/tools/make_registration.py
+6788d0472fc6ac641f58ebc83ee0b5bc9901363be6df2555abbd2b72c6dfc19a  rlp_wave/ledger/archive/SUPERSEDES_RL-A7_2026-11-15.txt
+58ec2a17183dae2b3e2dc6cc11d12b320a332204aeccc2f3211be33f91d2d6e6  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-15.md
+3b8d36e895beb7e248b61b42032e21a17bd2024162ff606be4eed388ba022803  rlp_wave/ledger/archive/RL-A6_2026-11-09/rlp_wave/tests/d/test_a6_registration.py
+e58e6dd33cccb04ecb84e71f112cb46ea528f722df5fc59f33fbdc40ca27c945  rlp_wave/tools/make_registration.py
+a605b0938a690fee73ed9852c2daca9aaefcc1073bf7d015ddd5e0a8be70592d  rlp_wave/tests/b/test_offline_arms.py
+c46bfb05ac7cd4e6919725ce6fd94eef1363a34362761cd2127a5730d19edf64  rlp_wave/tests/d/test_a7_amendment.py
+4f984b441df7818e28183473d155edee49f95266ee3a2c5529bc616c0652fcc0  rlp_wave/tests/d/test_a6_registration.py
+92d8ffe6d23becc4ca20bd106ca04c04bcb82ac5cb7a2d7daaa9b8c72902a01b  rlp_wave/build_logs/HOST_TOOLS_FILES_RL-A7_2026-11-15.json
+69cc5e4f9994a9bba40b31eaa090670671dd549fa16e5d330b6735d1ef731f56  rlp_wave/build_logs/a7/pre_edit_files_2026-11-15.sha256
+0efe8a5fb047577b5b073f0d326a9b1f6a2b4a3f5f33c2541e072bb21a7601b7  rlp_wave/build_logs/a7/pre_edit_snapshot_2026-11-15.tar.gz
+151198081e8af2ad690b99b93c05187bc00139a89458aa45dab02fa73d085aa0  rlp_wave/build_logs/a7/A7_REVIEW.json
+aada6d89987af70cc6099d9647804d51c9834535180c786d00b68926635b326e  rlp_wave/build_logs/a7/A7_RECHECK.md
+b3fc3324605fe4bf9c8ab3053edbc7e97fec98b9294a03ccd55bb062cb1a3a5e  rlp_wave/build_logs/a7/REGISTRATION_REPORT_v8.json
+100a51a10a52653572995bc924dfc9d2797d377c4200991b56c704e7384aba96  rlp_wave/build_logs/a7/ARMS_BY_PATH.json
+f400ebc821a981472d15f835fa17311d80bdbbf1983819940c738367d632e065  rlp_wave/build_logs/CM5_FILING_READINGS.json
+499f92b513d109aa314bacc5fba1cd8b57145bc823b73939ac8528410fdd5c89  rlp_wave/build_logs/t2_queues/T2scr/JOBS.json
+af1531228163e08ac0eb0f9852f3ace2d67b7bbaa8c58731cd012073740ee631  rlp_wave/build_logs/t2_queues/T2scr/QUEUE_BUILD.json
+555cd07be11a61d1909e5e087e65339bc31368b3bc72b2ad5fbeb8b4e300da79  rlp_wave/build_logs/t2_queues/T2scr/T2scr-q01.json
+1f5b11ce54be57796bfdb98458270f9856b09429f6422fab62a180cba04e6be9  rlp_wave/build_logs/t2_queues/T2scr/T2scr_PLAN.json
