@@ -1,0 +1,19 @@
+# rlp-CM7-2026-11-15b: mechanical runs-only code manifest version 7 (FC-29): version 6 plus the 3 run configurations of the LoRA placement check (T2-05, seed 0, at LR*_SFT 4e-4); registration record v9; with the GN2 reading records. Filed 2026-11-15
+# code manifest version 7: f4e060a15d5f899a4ea8dcf2e6fe072bc93a99e2693ccaab9393bd3821cf435c
+5a2bcbecbdf5a839f8194a3c86db211b7f9c7b9698ef4318630b0ca8bda92137  rlp_wave/RLP_REGISTERED.json
+efbc1ddfa0c4f97ce7284aae89e6f2d091e9f1dffcb4d837906144e0174df5ab  rlp_wave/build_logs/SUITE_GREEN.json
+87feb5fed84e6710ac37f8460485f10852b15cef32084fd1cecad40f3de51531  rlp_wave/bundles/rlp_bundle_cmv7-f4e060a15d5f.tar.gz
+bf6e3ade828a422bc596d8e4fc48380e5cae32ba39347d76740be8b1c52276e0  rlp_wave/ledger/archive/RL-A7_2026-11-15/RLP_REGISTERED.json
+1daa2622c58d441e227e6059baf8b15ee9e508c9aaa80c1a216e21f9ee325ad4  rlp_wave/ledger/archive/RL-A7_2026-11-15/SUITE_GREEN.json
+27af4a1b6120701e1e7139ff26d7e7ee50bb991708f7adfd07b80d3f1d40bf48  rlp_wave/ledger/archive/SUPERSEDES_CM7_2026-11-15b.txt
+a7545de77637b11977358018d9046d425d59e7d8de66dcab381f29e81c3441e8  rlp_wave/build_logs/HOST_TOOLS_FILES_CM7_2026-11-15b.json
+49ac8a44996615f048c2f625613889447542b63d284ff26d7daed9fec33f0619  rlp_wave/build_logs/cm7/pre_edit_files_2026-11-15b.sha256
+1d666b15ab9c3fed8c961f3f86f25934f03b675f7892caeaf9631a1eaa841670  rlp_wave/build_logs/cm7/pre_edit_snapshot_2026-11-15b.tar.gz
+96c31c121197a91012bab86dca2d905511203a94d7520ba9fa648db112fdbafb  rlp_wave/build_logs/RL-A7_FILING_READINGS.json
+4ef3f2a6a4de14af98b9d9c83a192e2ac5d80172c7538510726b334f4150c239  rlp_wave/build_logs/gn2/GN2_READING_2026-11-15.json
+8c6e6fee2d62f9b2a3be6b96db1abe4ec42ba26a25a905d864f92abd5fea2646  rlp_wave/build_logs/gn2/gn2_compute.py
+00eadf7b205b134aca957cf82c877e0fe6ea84cfe72547beaca21391f4bad2d6  rlp_wave/build_logs/gn2/diag.py
+ec29d4c036f321e7e05a264b164b22ab55161b1d29287e94f3bbca483a33adda  rlp_wave/build_logs/t2_queues/T2pc/JOBS.json
+75aa15381404d145551288f5fb859ce518c9a2363c8e75d25caf7ad2f23646d0  rlp_wave/build_logs/t2_queues/T2pc/QUEUE_BUILD.json
+109f1de1222a751ee6c639301c7a5948b7e0d7bcb693a698580a3da70fba590c  rlp_wave/build_logs/t2_queues/T2pc/T2pc-q01.json
+219e90dbdc416292860fe0215c580f23b7a32b8a13bfa4e96942185411b1d4f8  rlp_wave/build_logs/t2_queues/T2pc/T2pc_PLAN.json
