@@ -1,0 +1,26 @@
+# rlp-RL-A8-2026-11-18b: amendment A-8 (pre-result, record-only: the arXiv-54 cap 64, RL-1's dated decisions successor and settings successor) with the mechanical runs-only code manifest version 10 (FC-29): version 9 plus 27 run configurations (the T2 preference seed-0 runs at (LR*, beta*) = (5e-6, 0.03) and SimPO 5e-6, with their KL probes; the arXiv-54 zero-shot, W, +2 bar and encoder cells); registration record v12; the owner entries 2026-11-18a/b and the SEC-VER note (E31). Filed 2026-11-18
+# code manifest version 10: 6a252a89f0b300267ddbc6ab1efef94419b8c5036dd3a6e1fdcc33e74cb9b654
+56fe95e07d7d3167b5dca2c91d18b39e0294a89cacd84e6ab065abafe6f7ea9d  rlp_wave/RLP_REGISTERED.json
+7ed4dcecb71f23c569571edc9a6292750ecfb238cd36b5d34bbf9c3bc97105b0  rlp_wave/build_logs/SUITE_GREEN.json
+a324466e0f76bf07842e7afb3737c9257ad5ea05ea1bec26e5637d32507c80e5  rlp_wave/bundles/rlp_bundle_cmv10-6a252a89f0b3.tar.gz
+2b159e39138d29e6247c0c2e41edb32c1cc5b2b80edb61554d3410a188458957  rlp_wave/ledger/archive/CM9_2026-11-18/RLP_REGISTERED.json
+881bd3a22ee391017f23bd479e6b6026c382c413c44498823919d0866b1a1d67  rlp_wave/ledger/archive/CM9_2026-11-18/SUITE_GREEN.json
+4fb6f28274862e479d6fc9cb7dac44178ede7d982489b1f7d25f8cec55b8b284  rlp_wave/ledger/archive/SUPERSEDES_RL-A8_2026-11-18b.txt
+770f4332bfc23bfc1beb60e43f6455e2eed7c0db6e0ba0ff4b06594a8d259426  rlp_wave/build_logs/HOST_TOOLS_FILES_RL-A8_2026-11-18b.json
+49ac8a44996615f048c2f625613889447542b63d284ff26d7daed9fec33f0619  rlp_wave/build_logs/a8/pre_edit_files_2026-11-18b.sha256
+f919bcdb3353eb123968ae9d6cbde70368edb5eacf9c7484a81fecd260314728  rlp_wave/build_logs/a8/pre_edit_snapshot_2026-11-18b.tar.gz
+b876aa4e45f20819d1aa2c4a5953b4e1f9caa57a958d332f1fdf64a2a02d9264  rlp_wave/build_logs/CM9_FILING_READINGS.json
+8be58eec2f475b471833210476c32915cffa5ce94e856de9217af06d927f6597  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-18.md
+3a7b59bcb445dc712cb1c93548f8eabbc608dff892eff67f5baca6123d65e718  rlp_wave/build_logs/RL1_DECISIONS_2026-11-18.json
+a2c5e56e4d523294f017408154f92a8cf5709e3e9840900dd3462cdba087c071  rlp_wave/ledger/RL1_FROZEN_SETTINGS_A8.json
+08c4a9be4e8ab88c1e56537c6b5c1ea6145bd516f6296b915d916a95e196b75c  rlp_wave/ledger/OWNER_ENTRY_2026-11-18ab_verbatim.md
+ac789388095003a630e8bd0124732f773903af6b66a61f9d3bfdab821a89c78b  rlp_wave/build_logs/a9/SEC_VER_DESIGN_NOTE_2026-11-18.md
+1ffdf2f27f104fba87d84c2bfd413dd6d24b5936a372ba815da19fe7115345a0  rlp_wave/ledger/timestamps/SEC_VER_2026-11-18/ac789388095003a6/20261118T060132839058Z/SUMMARY.json
+80081c93870950011a42dd4f53b7cc911b5128597feab5c919aee75ac7d74177  rlp_wave/build_logs/t2_queues/T2q/JOBS.json
+9d714ab0f077b69dacf311acde2ac949009f970437bedbbd30261b3354ecd8b2  rlp_wave/build_logs/t2_queues/T2q/QUEUE_BUILD.json
+dae04bfc3f4817e7b4ffba0e8fb7632010e1af6f554e21ca4feffb792dba6868  rlp_wave/build_logs/t2_queues/T2q/T2q-q01.json
+ce21fa75f53a16dcc069426178c692c09d005739c802634f92a488662b16df20  rlp_wave/build_logs/t2_queues/T2q/T2q_PLAN.json
+8dfd6514cfbac84eaab07b5b39d9284b8717e141832b7c461bf9663908ddbcf7  rlp_wave/build_logs/t2_queues/T4ax/JOBS.json
+59b0ad7d64fa155dc53cfb72cc0783ccc9d74efae2d5493ec4f510f57d6a7020  rlp_wave/build_logs/t2_queues/T4ax/QUEUE_BUILD.json
+29b28ce1e9bc1d0f3e0711164b8f712c47e2f60351461d4ddb1621d3696e4220  rlp_wave/build_logs/t2_queues/T4ax/T4ax-q01.json
+b9792b0add955c7af7fe24b341fef1daf12fbd5b01af14cf890a2fb94fab9d9e  rlp_wave/build_logs/t2_queues/T4ax/T4ax_PLAN.json
