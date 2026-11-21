@@ -1,0 +1,26 @@
+# rlp-CM13-2026-11-21: mechanical runs-only code manifest version 13 (FC-29): version 12 plus 18 run configurations (the T3 GRPO* seeds 0-2 at the per-model checked rates, I-9.7; the descriptive dapo_ext seeds 0-2 at 2e-4, A9-R12); online DPO not run (engineering: DIAG-11/DIAG-12); registration record v15. Filed 2026-11-21
+# code manifest version 13: 94576ba7eed8f69c028f2e18d6a221f98ccc858d56dc914a4cd64065d70c22a4
+915cdddd2375c3e5ca65bafe40972fdd3c0b6dda72a94d54cccc7c71ce8bd1b1  rlp_wave/RLP_REGISTERED.json
+ec24f205dea8fc3ddc8adf439a11808f3e5c275a6f1572350658af82325af51d  rlp_wave/build_logs/SUITE_GREEN.json
+af40cbd4ae68247251ccc46698460600776dd41a5696277c2cf6a9254eeab71c  rlp_wave/bundles/rlp_bundle_cmv13-94576ba7eed8.tar.gz
+f65dde9b94ca32915976acb4b29d03f6c33abbd06a036fcbd35fd4e695c4d30e  rlp_wave/ledger/archive/RL-A9_2026-11-20/RLP_REGISTERED.json
+046af9db93bdb986692ec477658ab6974c305b7503a7bca53eca7a8c13a72d40  rlp_wave/ledger/archive/RL-A9_2026-11-20/SUITE_GREEN.json
+0191b1739a9ef9845ed2bc1478d4a4e5e75b2d2a90f7216409508a1a69ba0380  rlp_wave/ledger/archive/SUPERSEDES_CM13_2026-11-21.txt
+a8802ebe1db59c73aa6ccda3eb469e252cc563fe35f702812319ca7bbd6999ba  rlp_wave/build_logs/HOST_TOOLS_FILES_CM13_2026-11-21.json
+144f86966cae213dcedfd037b9f874bf3f0939e37416473b9f1b2ab0fbb1726f  rlp_wave/build_logs/cm13/pre_edit_files_2026-11-21.sha256
+c81b532778ef660d37c172067d62db570186b726e81b7504d2317d7a9c173d5b  rlp_wave/build_logs/cm13/pre_edit_snapshot_2026-11-21.tar.gz
+c4d6643eea2233c088be26161fe6e6081150212c1eda26f09aae5697e41fc620  rlp_wave/build_logs/RL-A9_FILING_READINGS.json
+541c9391fade9ea579256fb7836e02f54b0a891dd0a794cad27e16880d0ab022  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-21.md
+0d8b08a8cbfd407ac4f09e632922069226d3351aa6406420cf0beab1d6e2df64  rlp_wave/build_logs/diag12/T2-kl_probe-qwen3-1.7b-goemo-s1-online_dpo.attempt1.json
+7909962e217dc8d550b91c93e7751c2448a91bf10ec089f461f7572afa203f3b  rlp_wave/build_logs/diag12/T2-kl_probe-qwen3-1.7b-goemo-s2-online_dpo.attempt1.json
+2b18991fe8b461b4396f481bbb2f4d58ea17797d569149613d230808ee605bc7  rlp_wave/build_logs/diag12/T2-online_dpo-qwen3-1.7b-goemo-s0-r2.attempt1.json
+0cf01c817a20b4a3a5eb739fd4b80af67352cae1301e6d19934b1ed5f0fae8b8  rlp_wave/build_logs/diag12/T2-online_dpo-qwen3-1.7b-goemo-s1.attempt1.json
+e85e0158d185dd8279881c4556683c15cedb0c65585bb0c35198924398ac5b52  rlp_wave/build_logs/diag12/T2-online_dpo-qwen3-1.7b-goemo-s2.attempt1.json
+d00cb041fd16a97c455cbb7275b4a1d6c3e8b7f9a08bae308740c7d6254d2522  rlp_wave/build_logs/t2_queues/T3g/JOBS.json
+857b8bfa43a02dc13adeb91e8f93f6a7755487e2034b8e580a9667cba3f51a32  rlp_wave/build_logs/t2_queues/T3g/QUEUE_BUILD.json
+a0914acd439e83113c979755a743e5984d82c8a2a7c07128c513852e858458d6  rlp_wave/build_logs/t2_queues/T3g/T3g-q01.json
+b1f3694fc3843745a0d9977b66d423ad84230e21b2a9d7a455cc7efed956a451  rlp_wave/build_logs/t2_queues/T3g/T3g_PLAN.json
+a6e97d1a2cf80cf7b8ab10b26b25f928969c96f44ca9d26d7c7df1bb46f102e7  rlp_wave/build_logs/t2_queues/T2dx/JOBS.json
+3c4e42f0caf9ee49c0e6882f91009c5c0bb24b6503d0f9f318355f7591d744e3  rlp_wave/build_logs/t2_queues/T2dx/QUEUE_BUILD.json
+0c9e47aff8a238a3d229f56dcf672f04b49340cfbd382595f56d79744bad17f4  rlp_wave/build_logs/t2_queues/T2dx/T2dx-q01.json
+972ba99beeb1d6ea76158876dea9d2888fbd431cb7d16912769be2f722d90129  rlp_wave/build_logs/t2_queues/T2dx/T2dx_PLAN.json
