@@ -1,0 +1,30 @@
+# rlp-CM14-2026-11-22: host-tool amendment for the freeze (T9 reads keyed by adapter and frozen setting; the watcher's per-cell T9 admission check against the frozen claims file and the RL-1 record; the claims tool; registration options for the claims sha) with mechanical runs-only code manifest version 14: version 13 plus 14 run configurations of six registered cells never queued (T2-48 label prior, T2-51 vote row, the dev-B halves of T2-53, T2-53b, T5-07 and T5-08); registration record v16; an independent review of the tools before filing, its confirmed findings to be fixed before any claims file is registered. Filed 2026-11-22
+# code manifest version 14: 9670530b905b84367e7f3c5104b92d6535552bd95923e803a941677e55dc54db
+ef783890b677ba8d6e04aef611809183f2b0a9c2157040cd5a99b6878754aecf  rlp_wave/RLP_REGISTERED.json
+ef50842e3923e32e0dd45b115064252695169fa4d11d1b658152787d27c87ab9  rlp_wave/build_logs/SUITE_GREEN.json
+ad26c0f083b08ee3d69015418280c7949c5f96a69986f15e9ebef7f7da08269b  rlp_wave/bundles/rlp_bundle_cmv14-9670530b905b.tar.gz
+915cdddd2375c3e5ca65bafe40972fdd3c0b6dda72a94d54cccc7c71ce8bd1b1  rlp_wave/ledger/archive/CM13_2026-11-21/RLP_REGISTERED.json
+ec24f205dea8fc3ddc8adf439a11808f3e5c275a6f1572350658af82325af51d  rlp_wave/ledger/archive/CM13_2026-11-21/SUITE_GREEN.json
+9b04de3ed1fe232aee9b5c2531509473e46d506fa22f5e5a34d3bea21d366b5e  rlp_wave/ledger/archive/RL-A9_2026-11-20/rlp_wave/tools/rlp_queue.py
+25bd4c455f9ba1ce1cfcd3b8aa86d4b2a41be7c9294e77b909b435a2ee8c4482  rlp_wave/ledger/archive/RL-A6_2026-11-09/rlp_wave/tools/rlp_watch.py
+e58e6dd33cccb04ecb84e71f112cb46ea528f722df5fc59f33fbdc40ca27c945  rlp_wave/ledger/archive/RL-A7_2026-11-15/rlp_wave/tools/make_registration.py
+2be0f7a2abe2c78526a3ec58833b1186c9dd790593ec9aef18d7dba3ba9b735d  rlp_wave/ledger/archive/SUPERSEDES_CM14_2026-11-22.txt
+4afdb912fc47284326865947b05d3fa351ddbb5063660a6d9edd64f35c7f1a3d  rlp_wave/build_logs/HOST_TOOLS_FILES_CM14_2026-11-22.json
+144f86966cae213dcedfd037b9f874bf3f0939e37416473b9f1b2ab0fbb1726f  rlp_wave/build_logs/cm14/pre_edit_files_2026-11-22.sha256
+d0fe6c0ff68b46536175f302b9304f9d49bfee4d39ee7562d70854379d842e26  rlp_wave/build_logs/cm14/pre_edit_snapshot_2026-11-22.tar.gz
+8dae0b69aff3a468f14d8bd140f42a5bfd2a75880382b26c0180e9c48d4d9c9b  rlp_wave/build_logs/cm14/CM14_TOOLS_REVIEW_2026-11-22.json
+37b97929ab9bb02c0429a75cc763fd53e2262018dc2565953c1689329b486d72  rlp_wave/build_logs/CM13_FILING_READINGS.json
+1ab1c3a3b58d9ab42a7111be0f3b3ed9c5014a2e3ae423d7f8e182168208719c  rlp_wave/ledger/MAIN_SESSION_RULINGS_2026-11-22.md
+0098dbca8be3945e8786e24419d9a6f3053d040a43e9669bcb093bd2416121a1  rlp_wave/tools/rlp_queue.py
+62d3e71f03eef9987a3eb201e66dfa4697154d123857d65d4428101796b587f4  rlp_wave/tools/rlp_watch.py
+32313ca31acfafc347d807c44e6792a6a69d5845ac7b3b3eb138ecf29585d0fb  rlp_wave/tools/make_registration.py
+3de7681b9b9bf8ae4848a9e436077d211c7d127b7237c908e3773ef4c425d8a9  rlp_wave/tools/rlp_claims.py
+c2d864ce59f11093381816acbdb4b0f34d858c04f1e810416bb0288cae76ad62  rlp_wave/tests/d/test_rl2_claims.py
+d558a9284ba19f029df7d15aae3d85dbec68bef47ba2f63a5e86247d694c23ab  rlp_wave/build_logs/rl2/draft_2026-11-22/RL2_BUILD_REPORT.json
+efabae46228e1791901f87940fd77ad48c3e449e3dfdabfd1b4569f8ddb3f3a8  rlp_wave/build_logs/rl2/draft_2026-11-22/RL2_LEDGER_ENTRY_DRAFT.md
+173f5fdabca31b762c7ea39d1d28b71d98cf77140c502459cb0a99e424050b36  rlp_wave/build_logs/rl2/draft_2026-11-22/RL2_RATES.json
+73c872481b50bb5b9570b91ebd6e206df6fb9bbfc3d05fcd4ac905b8bbcac90f  rlp_wave/build_logs/rl2/draft_2026-11-22/RL2_RULINGS_DRAFT.md
+831b28de534c3b92cbb9d10a9cb3b257c403336fca10a4c5974cb86e0b810583  rlp_wave/build_logs/t2_queues/T2fz/JOBS.json
+75199b0f368e5221eecc3ceb822415ca9399b9e27e6b914254a9d8a37ae5b428  rlp_wave/build_logs/t2_queues/T2fz/QUEUE_BUILD.json
+0eda400628bdc7ae9d084b96db8ceab57adbcb1228b2803f41f394028df3d34f  rlp_wave/build_logs/t2_queues/T2fz/T2fz-q01.json
+a96f6925833c57172e744097808282568284b5a2db52b26df148c5f5a76d2192  rlp_wave/build_logs/t2_queues/T2fz/T2fz_PLAN.json
