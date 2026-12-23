@@ -1,0 +1,11 @@
+# rlp-owner-2026-12-23b: hash commitments of the owner's decisions on the paper's first version (what it releases, the author line, the statement on AI tools, the terms of OpenBookQA), the record of the registered review panel, the readings taken when amendment A-13 was filed, the results file and the two records of the regeneration of the paper's tables, which name the list of the tables; after every result of version 1
+# replaces the list of the same day under the tag rlp-owner-2026-12-23, whose form failed the study's filing check (rlp/replaced/README.md); the study's tools are unchanged since amendment A-13
+6334a9897027e39217671bc32c3a482432c15c777f334841ce5227fa5a04a3f6  rlp_wave/ledger/OWNER_ENTRY_2026-12-22a_verbatim.md
+e361cd92f1cbfd3d625413c373674b273b779c392e8eb20fd456280b18c453dd  rlp_wave/build_logs/PANEL_GN5_2026-12-23.json
+1e7185735abee2179b116fc827fb243df6fbbfdfb25617c6a2697652af9b39f7  rlp_wave/build_logs/RL-A13_FILING_READINGS.json
+9ece160476d91610cce59391afe4ce9746f87279ebeb8c5faf048b7e89db4193  rlp_wave/build_logs/rl3/results/RL3_RESULTS.json
+692970368e9e66faaefd6c6aec9dcf7c77dfaf9f2838f85b13de7ef4779a7606  rlp_wave/build_logs/rl3/regen/GN6_REGEN.json
+e0dca0f5e023b39cc40bc8e4b998b4589957958e6fe3fdb9140667c726eb7008  rlp_wave/build_logs/rl3/regen/GN6_REGEN_FROM_SCRATCH.json
+7425445ff7a35cba42afd8794ed981e94a2cd10a7cf4fec24054e52ef102f658  rlp_wave/build_logs/HOST_TOOLS_FILES_owner_2026-12-23b.json
+cdcfd342bf005da90e48c225c6d8f05f66908dc822a318bd0231a0b132c84ef3  rlp_wave/build_logs/owner_2026-12-23b/pre_edit_files_2026-12-23b.sha256
+bdcd1b0c360e47bd81a02678e6c84ce930e0b55ff57cad0e7e149b8db4e4d699  rlp_wave/build_logs/owner_2026-12-23b/pre_edit_snapshot_2026-12-23b.tar.gz
