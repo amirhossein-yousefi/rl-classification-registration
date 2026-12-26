@@ -7,3 +7,7 @@ study's private ledger until release. It contains no data and no predictions.
 
 Each registration adds one hash block under `rlp/hashes/` and one tag `rlp-<entry>-<date>`. One list was replaced on the day
 it was filed, because its form was wrong. It is kept under `rlp/replaced/`, with a note that says why.
+
+`addon/` holds the registration text of two exploratory methods (on-policy distillation and on-policy self-distillation) that were
+added on 26 December 2026, after all results of the study were known, with its hash list and timestamps. Its tag begins with
+`addon-`.
