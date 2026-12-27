@@ -1,4 +1,4 @@
-# Status: no run was made under this registration
+# Status on 27 December 2026: no run was made before the first time limit
 
 *Written on 27 December 2026, after the time limit of Section 5 had passed. The registration text beside this note is unchanged.*
 
