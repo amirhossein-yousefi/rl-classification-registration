@@ -10,4 +10,4 @@ it was filed, because its form was wrong. It is kept under `rlp/replaced/`, with
 
 `addon/` holds the registration text of two exploratory methods (on-policy distillation and on-policy self-distillation) that were
 added on 26 December 2026, after all results of the study were known, with its hash list and timestamps. Its tag begins with
-`addon-`.
+`addon-`. No run was made under it; `STATUS.md` in its folder says why.
