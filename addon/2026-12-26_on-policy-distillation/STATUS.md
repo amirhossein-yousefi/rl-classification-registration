@@ -1,3 +1,16 @@
+# Status on 28 December 2026: all runs of the two methods are made
+
+*Written on 28 December 2026, after the last run and after the analysis; the scores of the two methods were known by then. The registration text and
+`NOTE_c2.md`, beside this note, are unchanged.*
+
+- **The machine.** On 28 December 2026 we were given one NVIDIA RTX PRO 6000 machine, from 13:36 UTC on. The first run started at 13:41 UTC, the last one ended at 14:53 UTC.
+  That is after the time stamps of `NOTE_c2.md` (27 December 2026) and within its time limit.
+- **The runs.** Every run that was started is complete, each at its first attempt: four learning-rate checks and three main runs of each method.
+- **No test read was made**, and no score of the two methods on dev-B was looked at before both were complete. The analysis script was then run once.
+- **The results** will be in version 2 of the paper, whatever they are. They are exploratory. This repository holds no scores of the two methods.
+
+The status of 27 December 2026, before the first run, follows unchanged.
+
 # Status on 27 December 2026: no run was made before the first time limit
 
 *Written on 27 December 2026, after the time limit of Section 5 had passed. The registration text beside this note is unchanged.*

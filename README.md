@@ -10,5 +10,5 @@ it was filed, because its form was wrong. It is kept under `rlp/replaced/`, with
 
 `addon/` holds the registration text of two exploratory methods (on-policy distillation and on-policy self-distillation) that were
 added on 26 December 2026, after all results of the study were known, with its hash lists and timestamps. Its tags begin with
-`addon-` and keep the date of the folder. No run was made before the first time limit; `STATUS.md` in its folder says why.
-`NOTE_c2.md`, written on 27 December 2026, sets a new limit.
+`addon-` and keep the date of the folder. No run was made before the first time limit. `NOTE_c2.md`, written on 27 December 2026,
+set a new one, and all runs were made on 28 December 2026; `STATUS.md` in the same folder gives the details.
